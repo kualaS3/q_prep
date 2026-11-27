@@ -12,4 +12,5 @@ Easy,1661 Average Time of Process per Machine,SQL,self JOIN + AVG + ROUND,2026-1
 Easy,0577 Employee Bonus,SQL,LEFT JOIN + IS NULL for missing bonus,2026-11-18,,
 Medium,1280 Students and Examinations,SQL,CROSS JOIN all pairs + LEFT JOIN exams; COUNT(col),2026-11-18,,
 Medium,0570 Managers with at Least 5 Direct Reports,SQL,Self-join + GROUP BY + HAVING COUNT,2026-11-27,,
+Medium,1934 Confirmation Rate,SQL,LEFT JOIN + AVG(bool) + IFNULL + ROUND,2026-11-27,,
 
