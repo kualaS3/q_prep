@@ -50,3 +50,4 @@ Medium,0994 Rotting Oranges,Graphs,Multi-source BFS by level; fresh count,2026-1
 Medium,0322 Coin Change,Dynamic Programming,Bottom-up DP; dp[a] = 1 + min(dp[a-c]),2026-11-21,,
 
 Medium,0300 Longest Increasing Subsequence,Dynamic Programming,dp[i] = 1 + max dp[j] for nums[j] < nums[i],2026-11-21,,
+Medium,0198 House Robber,Dynamic Programming,dp[i] = max(dp[i-1], dp[i-2] + nums[i]),2026-11-27,,
