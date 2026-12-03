@@ -53,3 +53,4 @@ Medium,0300 Longest Increasing Subsequence,Dynamic Programming,dp[i] = 1 + max d
 Medium,0198 House Robber,Dynamic Programming,dp[i] = max(dp[i-1], dp[i-2] + nums[i]),2026-11-27,,
 Medium,0213 House Robber II,Dynamic Programming,run straight-line robber twice (skip first / skip last) and take max,2026-11-27,,
 Easy,0070 Climbing Stairs,Dynamic Programming,dp[i] = dp[i-1] + dp[i-2],2026-11-29,,
+Medium,0207 Course Schedule,Graphs,DFS three-state cycle detection,2026-12-03,,
