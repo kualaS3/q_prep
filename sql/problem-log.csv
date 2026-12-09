@@ -14,3 +14,4 @@ Medium,1280 Students and Examinations,SQL,CROSS JOIN all pairs + LEFT JOIN exams
 Medium,0570 Managers with at Least 5 Direct Reports,SQL,Self-join + GROUP BY + HAVING COUNT,2026-11-27,,
 Medium,1934 Confirmation Rate,SQL,LEFT JOIN + AVG(bool) + IFNULL + ROUND,2026-11-27,,
 Easy,0620 Not Boring Movies,SQL,WHERE filter + ORDER BY rating DESC,2026-11-27,,
+Easy,1251 Average Selling Price,SQL,weighted average with date-range join,2026-12-09,,
