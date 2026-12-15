@@ -16,3 +16,4 @@ Medium,1934 Confirmation Rate,SQL,LEFT JOIN + AVG(bool) + IFNULL + ROUND,2026-11
 Easy,0620 Not Boring Movies,SQL,WHERE filter + ORDER BY rating DESC,2026-11-27,,
 Easy,1251 Average Selling Price,SQL,weighted average with date-range join,2026-12-09,,
 Easy,1075 Project Employees I,SQL,join and average by group,2026-12-14,,
+Easy,1633 Percentage of Users Attended a Contest,SQL,scalar subquery for percentage,2026-12-14,,
