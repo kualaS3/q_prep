@@ -21,3 +21,5 @@ Easy,1211 Queries Quality and Percentage,SQL,average of ratio and boolean averag
 Medium,1193 Monthly Transactions I,SQL,conditional sums by month and country,2026-12-15,,
 Medium,1174 Immediate Food Delivery II,SQL,tuple IN subquery for first order per customer,2026-12-20,,
 Medium,0550 Game Play Analysis IV,SQL,tuple IN subquery with DATE_ADD for next-day login,2026-12-20,,
+
+Easy,2356 Number of Unique Subjects Taught by Each Teacher,SQL,count distinct by group,2026-12-20,,
