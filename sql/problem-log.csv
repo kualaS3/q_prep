@@ -23,3 +23,4 @@ Medium,1174 Immediate Food Delivery II,SQL,tuple IN subquery for first order per
 Medium,0550 Game Play Analysis IV,SQL,tuple IN subquery with DATE_ADD for next-day login,2026-12-20,,
 
 Easy,2356 Number of Unique Subjects Taught by Each Teacher,SQL,count distinct by group,2026-12-20,,
+Easy,0596 Classes More Than 5 Students,SQL,group by with having filter,2026-12-20,,
