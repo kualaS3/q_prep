@@ -26,3 +26,5 @@ Easy,2356 Number of Unique Subjects Taught by Each Teacher,SQL,count distinct by
 Easy,0596 Classes More Than 5 Students,SQL,group by with having filter,2026-12-20,,
 
 Easy,1729 Find Followers Count,SQL,group by count with ordering,2026-12-20,,
+
+Easy,0619 Biggest Single Number,SQL,subquery with having count equals one,2026-12-20,,
