@@ -29,3 +29,5 @@ Easy,1729 Find Followers Count,SQL,group by count with ordering,2026-12-20,,
 
 Easy,0619 Biggest Single Number,SQL,subquery with having count equals one,2026-12-20,,
 Medium,1045 Customers Who Bought All Products,SQL,count distinct equals scalar subquery total,2026-12-24,,
+
+Easy,1731 The Number of Employees Which Report to Each Employee,SQL,group by manager with correlated subquery for name,2026-12-24,,
