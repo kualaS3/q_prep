@@ -34,3 +34,4 @@ Easy,1731 The Number of Employees Which Report to Each Employee,SQL,group by man
 Easy,1789 Primary Department for Each Employee,SQL,primary flag or single-department subquery,2026-12-29,,
 
 Easy,0610 Triangle Judgement,SQL,case when triangle inequality,2026-12-30,,
+Medium,0180 Consecutive Numbers,SQL,triple self-join with id offsets,2027-01-01,,
